@@ -1,10 +1,30 @@
 Just some docs on how I'm hacking on airtime.
 
+## virtualbox
+
+### setup machine
+```
+mkdir airtime-vagrant
+cd airtime-vagrant
+vagrant init ubuntu/trusty64
+git clone https://github.com/radiorabe/airtime.git --depth=5
+vagrant up --provider virtualbox
+```
+
+### install airtime
+
+```
+cd /vagrant/airtime
+sudo ./install
+```
+
+## docker
+
 I usually use docker as my main work horse and am basing most of my work on the ubuntu image.
 
 **Don't use this** airtime won't really run on docker right...
 
-## start dev container
+### start dev container
 
 ```
 docker run --name=airtime-dev -p 80:8000 -v `pwd`:/airtime -ti ubuntu bash
@@ -17,7 +37,7 @@ docker start airtime-dev
 docker exec -ti airtime-dev bash
 ```
 
-## full install of airtime in container
+### full install of airtime in container
 
 Due to the fact that I mounted my airtime working copy at ``/airtime``, I change there and use ``-I`` to make the install use ``/airtime`` as webroot.
 
