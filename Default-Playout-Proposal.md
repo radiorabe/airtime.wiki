@@ -36,4 +36,4 @@ shows, even when they get scheduled on short notice.
 
 ## Appendix A:
 
-* [preliminary implementation of ui changes](https://github.com/sourcefabric/airtime/compare/2.5.x...radiorabe:feature/fallback-playlist)
+* [preliminary implementation of preference ui changes](https://github.com/sourcefabric/airtime/compare/2.5.x...radiorabe:feature/fallback-playlist)
