@@ -28,11 +28,12 @@ shows, even when they get scheduled on short notice.
     * standard playlist :point_right: start playing the list from top to bottom and switch back to the programmed schedule as soon as something scheduled is reached
     * smart playlist :point_right: start playing stuff from smart playlist according to playlist rules. tries to schedule stuff that fits into the block we need to full until the next scheduled show starts
     * stream :point_right: play a stream until the next scheduled show starts
+  - When a show is scheduled the show should never start late. The default playlist feature will either have to look ahead when scheduling default items or it could just switch to the scheduled show when the time is ready.
 * UI
   - now playing should reflect what song is currently playing
   - display of next track is subject to availability, ie. in the default playlist case we might just leave the info empty, but smart lists will have some info
   - a clear indicator that shows that the fallback playlist is running (in the on air stuff at the top of the page)
 
-Appendix A:
+## Appendix A:
 
 * [preliminary implementation of ui changes](https://github.com/sourcefabric/airtime/compare/2.5.x...radiorabe:feature/fallback-playlist)
